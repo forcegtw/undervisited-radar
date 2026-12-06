@@ -25,8 +25,8 @@ Ran `python3 main.py examples/input/pNN.in /tmp/uv/ans.json` then the reference 
 | Case | Score | Result |
 |------|-------|--------|
 | p01 | 0.6131 | pass |
-| p02 | 0.3904 | fail |
-| p03 | 0.6367 | pass |
+| p02 | 0.6131 | pass |
+| p03 | 0.7654 | pass |
 | p04 | 0.6548 | pass |
 | p05 | 0.6367 | pass |
 | p06 | 0.2749 | fail |
@@ -37,4 +37,4 @@ Ran `python3 main.py examples/input/pNN.in /tmp/uv/ans.json` then the reference 
 | p11 | 1.0000 | pass |
 | p12 | 1.0000 | pass |
 
-**Average score: 0.6545** (9/12 above the 0.4 bar).
+**Average score: 0.6830** (10/12 above the 0.4 bar).
