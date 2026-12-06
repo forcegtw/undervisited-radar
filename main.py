@@ -27,10 +27,10 @@ CAP_M = 6.4649        # momentum cap inside log1p
 LVL_MIN = 99.0111     # level threshold for launch bonus
 MOM_GATE = 1.9284     # momentum gate
 
-VIRAL_T = 1.15
-RISING_T = 1.07
-QUIET_T = 0.93
-K_VIRAL, K_RISING, K_FLAT, K_QUIET = 4, 2, 0, 0
+VIRAL_T = 1.21
+RISING_T = 1.12
+QUIET_T = 1.07
+K_VIRAL, K_RISING, K_FLAT, K_QUIET = 4, 2, 1, 0
 
 
 def platform_drift(games):
